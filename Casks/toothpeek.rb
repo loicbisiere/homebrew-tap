@@ -1,6 +1,6 @@
 cask "toothpeek" do
-  version "0.4.0"
-  sha256 "c332dd813caf7408336db349f50b746a479a388449fc0b42dbb44fd3acfa33aa"
+  version "0.4.1"
+  sha256 "597da1282882485a1b98cbbc44715254ca4370dfb93b7561aded42788bf4e260"
 
   url "https://github.com/loicbisiere/toothpeek/releases/download/v#{version}/Toothpeek-#{version}.zip"
   name "Toothpeek"
